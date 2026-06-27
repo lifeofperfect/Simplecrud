@@ -1,0 +1,39 @@
+# Compiled binaries / build output
+crud
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.*
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency vendor directory (we rely on go.mod/go.sum)
+/vendor/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Tooling / local agent state
+.claude/
+.qodo/
+__queuestorage__/
+
+# Environment files
+.env
+.env.local
